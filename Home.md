@@ -1,2 +1,3 @@
-# CRAPserver
-##    The central hub for all your CRAP.
+# CRAPserver - The central hub for all your CRAP
+
+## Architecture
